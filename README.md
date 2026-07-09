@@ -70,6 +70,7 @@ Check out some of my projects:
 <p align="center">
   <a href="https://www.veloryxai.com/"><img src="https://img.shields.io/badge/Project_01-Black?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://www.creativemindpreschool.com/"><img src="https://img.shields.io/badge/Project_02-Black?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.waverley.lk/"><img src="https://img.shields.io/badge/Project_02-Black?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 ---
