@@ -65,7 +65,7 @@
 
 ## 📂 My Projects
 
-Check out some of my projects:
+Check out some of my UI & Web projects:
 
 <p align="center">
   <a href="https://www.ashadijewellers.com/"><img src="https://img.shields.io/badge/Project_01-Black?style=for-the-badge&logo=github&logoColor=white" /></a>
